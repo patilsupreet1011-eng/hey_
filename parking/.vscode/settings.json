@@ -1,0 +1,10 @@
+{
+    "python.defaultInterpreterPath": "${workspaceFolder}/CNN/venv/bin/python3.12",
+    "python.terminal.activateEnvironment": true,
+    "terminal.integrated.env.osx": {
+        "VIRTUAL_ENV": "${workspaceFolder}/CNN/venv",
+        "PATH": "${workspaceFolder}/CNN/venv/bin:${env:PATH}"
+    },
+    "idf.enableUpdateAvailableNotification": false,
+    "esp-idf.autoActivateVenv": false
+}

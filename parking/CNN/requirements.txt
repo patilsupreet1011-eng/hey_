@@ -1,0 +1,11 @@
+tensorflow-macos==2.16.2; sys_platform == "darwin" and platform_machine == "arm64"
+tensorflow-metal==1.2.0; sys_platform == "darwin" and platform_machine == "arm64"
+tensorflow==2.16.2; sys_platform == "darwin" and platform_machine == "x86_64"
+keras==3.14.0
+numpy==1.26.4
+opencv-python==4.10.0.84
+Pillow==12.2.0
+scipy==1.14.1
+scikit-learn==1.8.0
+matplotlib==3.10.8
+h5py==3.14.0
